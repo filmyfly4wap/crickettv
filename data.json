@@ -28,7 +28,7 @@
     {
       "id": "hindi",
       "stream": "https://crickettv.pages.dev/vishuplaymax?id=STEN3",
-      "name": "India vs Newzealand",
+      "name": "India vs Srilanka",
       "logo": "https://i.postimg.cc/Z5WG6Tvx/hindi1.png",
       "category": "Cricket",
       "language": "Hindi",
@@ -37,7 +37,7 @@
     {
       "id": "English",
       "stream": "https://crickettv.pages.dev/vishuplaymax?id=STEN5",
-      "name": "India vs Newzealand",
+      "name": "India vs Srilanka",
       "logo": "https://i.postimg.cc/YCTJ3JQ3/english1.png",
       "category": "Cricket",
       "language": "English",
@@ -46,7 +46,7 @@
     {
       "id": "Tamil",
       "stream": "https://crickettv.pages.dev/vishuplaymax?id=STENT",
-      "name": "India vs Newzealand",
+      "name": "India vs Srilanka",
       "logo": "https://i.postimg.cc/YCTJ3JQ3/english1.png",
       "category": "Cricket",
       "language": "Tamil",
@@ -55,7 +55,7 @@
     {
       "id": "Telugu",
       "stream": "https://crickettv.pages.dev/vishuplaymax?id=STENTU",
-      "name": "India vs Newzealand",
+      "name": "India vs Srilanka",
       "logo": "https://i.postimg.cc/YCTJ3JQ3/english1.png",
       "category": "Cricket",
       "language": "Telugu",
@@ -64,7 +64,7 @@
     {
       "id": "Kannada",
       "stream": "https://crickettv.pages.dev/vishuplaymax?id=KA2SD",
-      "name": "India vs Newzealand",
+      "name": "India vs Srilanka",
       "logo": "https://i.postimg.cc/YCTJ3JQ3/english1.png",
       "category": "Cricket",
       "language": "Kannada",
@@ -73,10 +73,6 @@
   ],
   "categories": [
     
-    {
-      "id": "INDvsNZ",
-      "title": "India vs New Zealand"
-    },
     {
       "id": "INDvsSL",
       "title": "India vs Sri Lanka"
@@ -91,161 +87,6 @@
     }
   ],
   "matches": [
-
-    {
-      "match_id": 28,
-      "share": "India-vs-newzealand",
-      "category": "INDvsNZ",
-      "title": "2nd T20I • Christchurch, Hagley Oval",
-      "src": "https://flagcdn.com/in.svg",
-      "src_2": "https://flagcdn.com/nz.svg",
-      "team_1": "India",
-      "team_2": "New Zealand",
-      "status": "UPCOMING",
-      "startTime": "12:00:00 PM 24-10-2026",
-      "durationHours": 5,
-      "button": "India-vs-newzealand.html"
-    },
-    {
-      "match_id": 29,
-      "share": "India-vs-New-Zealand",
-      "category": "INDvsNZ",
-      "title": "3rd T20I • Wellington, Sky Stadium",
-      "src": "https://flagcdn.com/in.svg",
-      "src_2": "https://flagcdn.com/nz.svg",
-      "team_1": "India",
-      "team_2": "New Zealand",
-      "status": "UPCOMING",
-      "startTime": "12:00:00 PM 27-10-2026",
-      "durationHours": 5,
-      "button": "India-vs-newzealand.html"
-    },
-    {
-      "match_id": 30,
-      "share": "India-vs-New-Zealand",
-      "category": "INDvsNZ",
-      "title": "4th T20I • Auckland, Eden Park",
-      "src": "https://flagcdn.com/in.svg",
-      "src_2": "https://flagcdn.com/nz.svg",
-      "team_1": "India",
-      "team_2": "New Zealand",
-      "status": "UPCOMING",
-      "startTime": "12:00:00 PM 30-10-2026",
-      "durationHours": 5,
-      "button": "India-vs-newzealand.html"
-    },
-    {
-      "match_id": 31,
-      "share": "India-vs-New-Zealand",
-      "category": "INDvsNZ",
-      "title": "5th T20I • Hamilton, Seddon Park",
-      "src": "https://flagcdn.com/in.svg",
-      "src_2": "https://flagcdn.com/nz.svg",
-      "team_1": "India",
-      "team_2": "New Zealand",
-      "status": "UPCOMING",
-      "startTime": "12:00:00 PM 01-11-2026",
-      "durationHours": 5,
-      "button": "India-vs-newzealand.html"
-    },
-    {
-      "match_id": 32,
-      "share": "India-vs-New-Zealand",
-      "category": "INDvsNZ",
-      "title": "1st ODI • Auckland, Eden Park",
-      "src": "https://flagcdn.com/in.svg",
-      "src_2": "https://flagcdn.com/nz.svg",
-      "team_1": "India",
-      "team_2": "New Zealand",
-      "status": "UPCOMING",
-      "startTime": "07:00:00 AM 04-11-2026",
-      "durationHours": 8,
-      "button": "India-vs-newzealand.html"
-    },
-    {
-      "match_id": 33,
-      "share": "India-vs-New-Zealand",
-      "category": "INDvsNZ",
-      "title": "2nd ODI • Wellington, Sky Stadium",
-      "src": "https://flagcdn.com/in.svg",
-      "src_2": "https://flagcdn.com/nz.svg",
-      "team_1": "India",
-      "team_2": "New Zealand",
-      "status": "UPCOMING",
-      "startTime": "07:00:00 AM 07-11-2026",
-      "durationHours": 8,
-      "button": "India-vs-newzealand.html"
-    },
-    {
-      "match_id": 34,
-      "share": "India-vs-New-Zealand",
-      "category": "INDvsNZ",
-      "title": "3rd ODI • Hamilton, Seddon Park",
-      "src": "https://flagcdn.com/in.svg",
-      "src_2": "https://flagcdn.com/nz.svg",
-      "team_1": "India",
-      "team_2": "New Zealand",
-      "status": "UPCOMING",
-      "startTime": "07:00:00 AM 10-11-2026",
-      "durationHours": 8,
-      "button": "India-vs-newzealand.html"
-    },
-    {
-      "match_id": 35,
-      "share": "India-vs-New-Zealand",
-      "category": "INDvsNZ",
-      "title": "4th ODI • Mount Maunganui, Bay Oval",
-      "src": "https://flagcdn.com/in.svg",
-      "src_2": "https://flagcdn.com/nz.svg",
-      "team_1": "India",
-      "team_2": "New Zealand",
-      "status": "UPCOMING",
-      "startTime": "07:00:00 AM 13-11-2026",
-      "durationHours": 8,
-      "button": "India-vs-newzealand.html"
-    },
-    {
-      "match_id": 36,
-      "share": "India-vs-New-Zealand",
-      "category": "INDvsNZ",
-      "title": "5th ODI • Mount Maunganui, Bay Oval",
-      "src": "https://flagcdn.com/in.svg",
-      "src_2": "https://flagcdn.com/nz.svg",
-      "team_1": "India",
-      "team_2": "New Zealand",
-      "status": "UPCOMING",
-      "startTime": "07:00:00 AM 15-11-2026",
-      "durationHours": 8,
-      "button": "India-vs-newzealand.html"
-    },
-    {
-      "match_id": 37,
-      "share": "India-vs-New-Zealand",
-      "category": "INDvsNZ",
-      "title": "1st Test • Wellington, Basin Reserve",
-      "src": "https://flagcdn.com/in.svg",
-      "src_2": "https://flagcdn.com/nz.svg",
-      "team_1": "India",
-      "team_2": "New Zealand",
-      "status": "UPCOMING",
-      "startTime": "07:00:00 AM 19-11-2026",
-      "durationHours": 8,
-      "button": "India-vs-newzealand.html"
-    },
-    {
-      "match_id": 38,
-      "share": "India-vs-New-Zealand",
-      "category": "INDvsNZ",
-      "title": "2nd Test • Christchurch, Hagley Oval",
-      "src": "https://flagcdn.com/in.svg",
-      "src_2": "https://flagcdn.com/nz.svg",
-      "team_1": "India",
-      "team_2": "New Zealand",
-      "status": "UPCOMING",
-      "startTime": "03:30:00 AM 27-11-2026",
-      "durationHours": 8,
-      "button": "India-vs-newzealand.html"
-    },
     {
       "match_id": 39,
       "share": "India-vs-srilanka",
