@@ -75,7 +75,7 @@
   "ILT20": [
     {
       "id": "hindi",
-      "stream": "https://crickettv.pages.dev/vishuplaymax?id=H1HD",
+      "stream": "https://crickettv.pages.dev/ilt-hindi",
       "name": "India vs Srilanka",
       "logo": "https://i.postimg.cc/Z5WG6Tvx/hindi1.png",
       "category": "Cricket",
@@ -84,7 +84,7 @@
     },
     {
       "id": "English",
-      "stream": "https://crickettv.pages.dev/vishuplaymax?id=E1HD",
+      "stream": "https://crickettv.pages.dev/ilt-english",
       "name": "India vs Srilanka",
       "logo": "https://i.postimg.cc/YCTJ3JQ3/english1.png",
       "category": "Cricket",
