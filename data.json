@@ -15,7 +15,7 @@
     },
     {
       "img": "https://raw.githubusercontent.com/filmyfly4wap/icon/main/audio.png",
-      "link": "http://cricketlive.wapact.com/page-music.html"
+      "link": "https://crickettv.pages.dev/music"
     },
     {
       "img": "https://i.postimg.cc/W3CsyVyp/Whats-App.png",
@@ -24,10 +24,10 @@
   ],
   "defaultId": "hindi",
   "notice": "⚠️ Server slow hone par page refresh karein. Latest updates ke liye WhatsApp Group Join karein.",
-  "channels": [
+    "INDvsSL": [
     {
       "id": "hindi",
-      "stream": "https://crickettv.pages.dev/vishuplaymax?id=STEN3",
+      "stream": "https://crickettv.pages.dev/vishuplaymax?id=H1HD",
       "name": "India vs Srilanka",
       "logo": "https://i.postimg.cc/Z5WG6Tvx/hindi1.png",
       "category": "Cricket",
@@ -36,7 +36,7 @@
     },
     {
       "id": "English",
-      "stream": "https://crickettv.pages.dev/vishuplaymax?id=STEN5",
+      "stream": "https://crickettv.pages.dev/vishuplaymax?id=E1HD",
       "name": "India vs Srilanka",
       "logo": "https://i.postimg.cc/YCTJ3JQ3/english1.png",
       "category": "Cricket",
@@ -45,7 +45,7 @@
     },
     {
       "id": "Tamil",
-      "stream": "https://crickettv.pages.dev/vishuplaymax?id=STENT",
+      "stream": "https://crickettv.pages.dev/vishuplaymax?id=TL1SD",
       "name": "India vs Srilanka",
       "logo": "https://i.postimg.cc/YCTJ3JQ3/english1.png",
       "category": "Cricket",
@@ -54,7 +54,7 @@
     },
     {
       "id": "Telugu",
-      "stream": "https://crickettv.pages.dev/vishuplaymax?id=STENTU",
+      "stream": "https://crickettv.pages.dev/vishuplaymax?id=TU1SD",
       "name": "India vs Srilanka",
       "logo": "https://i.postimg.cc/YCTJ3JQ3/english1.png",
       "category": "Cricket",
@@ -63,7 +63,7 @@
     },
     {
       "id": "Kannada",
-      "stream": "https://crickettv.pages.dev/vishuplaymax?id=KA2SD",
+      "stream": "https://crickettv.pages.dev/vishuplaymax?id=KA1SD",
       "name": "India vs Srilanka",
       "logo": "https://i.postimg.cc/YCTJ3JQ3/english1.png",
       "category": "Cricket",
