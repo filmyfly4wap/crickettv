@@ -71,6 +71,28 @@
       "label": "Kannada Live Now"
     }
   ],
+  
+  "ILT20": [
+    {
+      "id": "hindi",
+      "stream": "https://crickettv.pages.dev/vishuplaymax?id=H1HD",
+      "name": "India vs Srilanka",
+      "logo": "https://i.postimg.cc/Z5WG6Tvx/hindi1.png",
+      "category": "Cricket",
+      "language": "Hindi",
+      "label": "Hindi Live Now"
+    },
+    {
+      "id": "English",
+      "stream": "https://crickettv.pages.dev/vishuplaymax?id=E1HD",
+      "name": "India vs Srilanka",
+      "logo": "https://i.postimg.cc/YCTJ3JQ3/english1.png",
+      "category": "Cricket",
+      "language": "English",
+      "label": "English Live Now"
+    },
+  ],
+  
   "categories": [
     {
       "id": "ILT20",
