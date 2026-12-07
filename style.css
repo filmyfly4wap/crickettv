@@ -65,7 +65,7 @@
       width: 100%;
       padding: 10px 0;
       position: relative;
-      margin: 0 auto;
+      margin-top: 10px;
       max-width: 980px;
     }
     .slider-container.hidden { display: none !important; }
