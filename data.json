@@ -92,6 +92,27 @@
       "label": "English Live Now"
     }
   ],
+
+  "INDvsNP": [
+    {
+      "id": "hindi",
+      "stream": "https://crickettv.pages.dev/vishuplaymax?id=STEN3",
+      "name": "India A vs Nepal",
+      "logo": "https://i.postimg.cc/Z5WG6Tvx/hindi1.png",
+      "category": "Cricket",
+      "language": "Hindi",
+      "label": "Hindi Live Now"
+    },
+    {
+      "id": "English",
+      "stream": "https://crickettv.pages.dev/vishuplaymax?id=STEN5",
+      "name": "India A vs Nepal",
+      "logo": "https://i.postimg.cc/YCTJ3JQ3/english1.png",
+      "category": "Cricket",
+      "language": "English",
+      "label": "English Live Now"
+    }
+  ],
   
   "categories": [
     {
