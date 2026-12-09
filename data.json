@@ -93,7 +93,7 @@
     }
   ],
 
-  "SA-WvsIND-W": [
+  "SA-vs-IND-W": [
     {
       "id": "hindi",
       "stream": "https://crickettv.pages.dev/vishuplaymax?id=H1HD",
@@ -120,7 +120,7 @@
       "title": "International League T20 2026"
     },
     {
-      "id": "SA-WvsIND-W",
+      "id": "SA-vs-IND-W",
       "title": "India Women tour of South Africa"
     },
     {
@@ -141,7 +141,7 @@
        {
     "match_id": 17,
     "share": "South-Africa-Women-vs-India-Women",
-    "category": "SA-WvsIND-W",
+    "category": "SA-vs-IND-W",
     "title": "Only Test - St George's Park, Gqeberha",
     "src": "https://flagcdn.com/za.svg",
     "src_2": "https://flagcdn.com/in.svg",
@@ -155,7 +155,7 @@
   {
     "match_id": 18,
     "share": "South-Africa-Women-vs-India-Women",
-    "category": "SA-WvsIND-W",
+    "category": "SA-vs-IND-W",
     "title": "1st ODI - Boland Park, Paarl",
     "src": "https://flagcdn.com/za.svg",
     "src_2": "https://flagcdn.com/in.svg",
@@ -169,7 +169,7 @@
   {
     "match_id": 19,
     "share": "South-Africa-Women-vs-India-Women",
-    "category": "SA-WvsIND-W",
+    "category": "SA-vs-IND-W",
     "title": "2nd ODI - Newlands, Cape Town",
     "src": "https://flagcdn.com/za.svg",
     "src_2": "https://flagcdn.com/in.svg",
@@ -183,7 +183,7 @@
   {
     "match_id": 20,
     "share": "South-Africa-Women-vs-India-Women",
-    "category": "SA-WvsIND-W",
+    "category": "SA-vs-IND-W",
     "title": "3rd ODI - Mangaung Oval, Bloemfontein",
     "src": "https://flagcdn.com/za.svg",
     "src_2": "https://flagcdn.com/in.svg",
@@ -197,7 +197,7 @@
   {
     "match_id": 21,
     "share": "South-Africa-Women-vs-India-Women",
-    "category": "SA-WvsIND-W",
+    "category": "SA-vs-IND-W",
     "title": "1st T20I - Willowmoore Park, Benoni",
     "src": "https://flagcdn.com/za.svg",
     "src_2": "https://flagcdn.com/in.svg",
@@ -211,7 +211,7 @@
   {
     "match_id": 22,
     "share": "South-Africa-Women-vs-India-Women",
-    "category": "SA-WvsIND-W",
+    "category": "SA-vs-IND-W",
     "title": "2nd T20I - NWU Fanie Du Toit Sports Ground, Potchefstroom",
     "src": "https://flagcdn.com/za.svg",
     "src_2": "https://flagcdn.com/in.svg",
@@ -225,7 +225,7 @@
   {
     "match_id": 23,
     "share": "South-Africa-Women-vs-India-Women",
-    "category": "SA-WvsIND-W",
+    "category": "SA-vs-IND-W",
     "title": "3rd T20I - NWU Fanie Du Toit Sports Ground, Potchefstroom",
     "src": "https://flagcdn.com/za.svg",
     "src_2": "https://flagcdn.com/in.svg",
