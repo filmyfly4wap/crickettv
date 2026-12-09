@@ -93,11 +93,11 @@
     }
   ],
 
-  "INDvsNP": [
+  "SA-WvsIND-W": [
     {
       "id": "hindi",
-      "stream": "https://crickettv.pages.dev/vishuplaymax?id=STEN3",
-      "name": "India A vs Nepal",
+      "stream": "https://crickettv.pages.dev/vishuplaymax?id=H1HD",
+      "name": "India Women tour of South Africa",
       "logo": "https://i.postimg.cc/Z5WG6Tvx/hindi1.png",
       "category": "Cricket",
       "language": "Hindi",
@@ -105,8 +105,8 @@
     },
     {
       "id": "English",
-      "stream": "https://crickettv.pages.dev/vishuplaymax?id=STEN5",
-      "name": "India A vs Nepal",
+      "stream": "https://crickettv.pages.dev/vishuplaymax?id=E1HD",
+      "name": "India Women tour of South Africa",
       "logo": "https://i.postimg.cc/YCTJ3JQ3/english1.png",
       "category": "Cricket",
       "language": "English",
@@ -118,6 +118,10 @@
     {
       "id": "ILT20",
       "title": "International League T20 2026"
+    },
+    {
+      "id": "SA-WvsIND-W",
+      "title": "India Women tour of South Africa"
     },
     {
       "id": "INDvsSL",
@@ -133,6 +137,105 @@
     }
   ],
   "matches": [
+
+       {
+    "match_id": 17,
+    "share": "South-Africa-Women-vs-India-Women",
+    "category": "SA-WvsIND-W",
+    "title": "Only Test - St George's Park, Gqeberha",
+    "src": "https://flagcdn.com/za.svg",
+    "src_2": "https://flagcdn.com/in.svg",
+    "team_1": "South Africa Women",
+    "team_2": "India Women",
+    "status": "UPCOMING",
+    "startTime": "01:30:00 PM 09-12-2026",
+    "durationHours": 8,
+    "button": "south-africa-women-vs-india-women.html"
+  },
+  {
+    "match_id": 18,
+    "share": "South-Africa-Women-vs-India-Women",
+    "category": "SA-WvsIND-W",
+    "title": "1st ODI - Boland Park, Paarl",
+    "src": "https://flagcdn.com/za.svg",
+    "src_2": "https://flagcdn.com/in.svg",
+    "team_1": "South Africa Women",
+    "team_2": "India Women",
+    "status": "UPCOMING",
+    "startTime": "01:30:00 PM 16-12-2026",
+    "durationHours": 8,
+    "button": "south-africa-women-vs-india-women.html"
+  },
+  {
+    "match_id": 19,
+    "share": "South-Africa-Women-vs-India-Women",
+    "category": "SA-WvsIND-W",
+    "title": "2nd ODI - Newlands, Cape Town",
+    "src": "https://flagcdn.com/za.svg",
+    "src_2": "https://flagcdn.com/in.svg",
+    "team_1": "South Africa Women",
+    "team_2": "India Women",
+    "status": "UPCOMING",
+    "startTime": "05:30:00 PM 19-12-2026",
+    "durationHours": 8,
+    "button": "south-africa-women-vs-india-women.html"
+  },
+  {
+    "match_id": 20,
+    "share": "South-Africa-Women-vs-India-Women",
+    "category": "SA-WvsIND-W",
+    "title": "3rd ODI - Mangaung Oval, Bloemfontein",
+    "src": "https://flagcdn.com/za.svg",
+    "src_2": "https://flagcdn.com/in.svg",
+    "team_1": "South Africa Women",
+    "team_2": "India Women",
+    "status": "UPCOMING",
+    "startTime": "05:30:00 PM 22-12-2026",
+    "durationHours": 8,
+    "button": "south-africa-women-vs-india-women.html"
+  },
+  {
+    "match_id": 21,
+    "share": "South-Africa-Women-vs-India-Women",
+    "category": "SA-WvsIND-W",
+    "title": "1st T20I - Willowmoore Park, Benoni",
+    "src": "https://flagcdn.com/za.svg",
+    "src_2": "https://flagcdn.com/in.svg",
+    "team_1": "South Africa Women",
+    "team_2": "India Women",
+    "status": "UPCOMING",
+    "startTime": "09:30:00 PM 26-12-2026",
+    "durationHours": 4,
+    "button": "south-africa-women-vs-india-women.html"
+  },
+  {
+    "match_id": 22,
+    "share": "South-Africa-Women-vs-India-Women",
+    "category": "SA-WvsIND-W",
+    "title": "2nd T20I - NWU Fanie Du Toit Sports Ground, Potchefstroom",
+    "src": "https://flagcdn.com/za.svg",
+    "src_2": "https://flagcdn.com/in.svg",
+    "team_1": "South Africa Women",
+    "team_2": "India Women",
+    "status": "UPCOMING",
+    "startTime": "09:30:00 PM 29-12-2026",
+    "durationHours": 4,
+    "button": "south-africa-women-vs-india-women.html"
+  },
+  {
+    "match_id": 23,
+    "share": "South-Africa-Women-vs-India-Women",
+    "category": "SA-WvsIND-W",
+    "title": "3rd T20I - NWU Fanie Du Toit Sports Ground, Potchefstroom",
+    "src": "https://flagcdn.com/za.svg",
+    "src_2": "https://flagcdn.com/in.svg",
+    "team_1": "South Africa Women",
+    "team_2": "India Women",
+    "status": "UPCOMING",
+    "startTime": "09:30:00 PM 30-12-2026",
+    "durationHours": 4,
+    "button": "south-africa-women-vs-india-women.html"
+  }
 
       {
     "match_id": 24,
