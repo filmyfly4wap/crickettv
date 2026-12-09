@@ -71,7 +71,7 @@
       "label": "Kannada Live Now"
     }
   ],
-  "defaultId": "hindi",
+
   "ILT20": [
     {
       "id": "hindi",
@@ -92,10 +92,10 @@
       "label": "English Live Now"
     }
   ],
-"defaultId": "EnglishAd",
+
   "SAvsIND": [
     {
-      "id": "EnglishAd",
+      "id": "hindi",
       "stream": "https://crickettv.pages.dev/vishuplaymax?id=willow",
       "name": "India Women tour of South Africa",
       "logo": "https://i.postimg.cc/Z5WG6Tvx/hindi1.png",
