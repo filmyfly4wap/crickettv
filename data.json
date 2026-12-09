@@ -92,16 +92,16 @@
       "label": "English Live Now"
     }
   ],
-
+"defaultId": "EnglishAd",
   "SAvsIND": [
     {
-      "id": "hindi",
-      "stream": "https://crickettv.pages.dev/vishuplaymax?id=E1HD",
+      "id": "EnglishAd",
+      "stream": "https://crickettv.pages.dev/vishuplaymax?id=willow",
       "name": "India Women tour of South Africa",
       "logo": "https://i.postimg.cc/Z5WG6Tvx/hindi1.png",
       "category": "Cricket",
-      "language": "Hindi",
-      "label": "Hindi Live Now"
+      "language": "English",
+      "label": "Ad Free Live Now"
     },
     {
       "id": "English",
